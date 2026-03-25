@@ -1,0 +1,5 @@
+"Listing Id","Standard Status","Property Sub Type","Street Number Numeric","Street Dir Prefix","Street Name","Street Dir Suffix","City","Zip Code","List Price","Close Price","Price Per Square Foot","Bedrooms Total","Bathrooms Total Integer","Living Area","Lot Size Area","Days Active in MLS","Cumulative Days Active In MLS","Contract Status Change Date","Latitude","Longitude"
+"DW26028508","Active","Single Family Residence","736","E","Century","","Los Angeles","90002","659000","","620.53","3","2","1062","5638","39","39","2026-02-08","33.945252","-118.261381"
+"SB26040402","Active","Single Family Residence","937","E","91st.","E","Los Angeles","90002","700000","","649.95","3","1","1077","6054","17","17","2026-02-24","33.954101","-118.257294"
+"SR25280169","Active","Single Family Residence","824","W","74th","","Los Angeles","90044","665000","","565.48","3","1","1176","5603","86","86","2025-12-24","33.972397","-118.288002"
+"RS25181384","Active","Single Family Residence","1251","W","119th","","Los Angeles","90044","675000","","514.48","3","2","1312","5003","170","170","2025-08-08","33.924944","-118.297571"
